@@ -19,6 +19,8 @@ The system is deployed on **AWS EKS** and processes images asynchronously using 
 9. Workers compress image into medium and small sizes  
 10. Workers upload compressed images back to S3  
 
+-- All resources are provisioned using Terraform except S3 Bucket (S3 Bucket is created manually with Event Bridge Notification turned on)
+
 ---
 
 # S3 Pre-Signed URL Notes
