@@ -57,6 +57,7 @@ curl -X PUT \
   "PRESIGNED_URL"
 ```
 
+- The upload script takes care of all these.
 ---
 
 # VPC CIDR Planning (Building Analogy)
