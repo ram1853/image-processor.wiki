@@ -366,6 +366,8 @@ aws eks create-pod-identity-association \
 
 Pods now inherit IAM permissions.
 
+- Instead of above command, we can use terraform resource as well.
+
 ---
 
 # Multiple Permission Sets
