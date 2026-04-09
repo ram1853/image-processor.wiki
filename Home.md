@@ -398,6 +398,10 @@ IRSA:
 
 ---
 
+<img width="2701" height="1520" alt="event_driven_image_processing" src="https://github.com/user-attachments/assets/b5fc308a-ca5e-4522-92e4-7d942b6d2616" />
+
+- The above architecture diagram is created using Kiro-CLI (Reference - https://aws.amazon.com/blogs/machine-learning/build-aws-architecture-diagrams-using-amazon-q-cli-and-mcp/)
+
 # TODO
 
 - Explore KEDA autoscaling
